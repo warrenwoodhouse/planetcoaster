@@ -1,12 +1,12 @@
-# Great Yarmouth Pleasure Beach Roller Coaster — PS5 Blueprints
+# Great Yarmouth Pleasure Beach Roller Coaster Blueprint Guide
 
-## Planet Coaster: Console Edition and Planet Coaster 2
+Guide by [Warren Woodhouse](https://warrenwoodhouse.github.io/) with support from [Cirrus](https://warrenwoodhouse.github.io/blogs/cirralis).
 
-Prepared for Warren Woodhouse.
+Build guide for Planet Coaster: Console Edition and Planet Coaster 2: Console Edition
 
-**No mods. No DLC content.**
+**No Mods and No DLC Content Packs**
 
-This is the blue wooden scenic railway in your screenshot: **Roller Coaster** at Great Yarmouth Pleasure Beach, also known as the Scenic Railway.
+This is a blue wooden rollercoaster known as the Scenic Railway at Great Yarmouth Pleasure Beach in Great Yarmouth, East Anglia, England, United Kingdom.
 
 ---
 
