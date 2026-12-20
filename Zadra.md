@@ -1,12 +1,12 @@
-# Zadra — PS5 Design Blueprints
+# Zadra Blueprint Guide
 
-## Planet Coaster: Console Edition and Planet Coaster 2
+Guide by [Warren Woodhouse](https://warrenwoodhouse.github.io/) with support from [Cirrus](https://warrenwoodhouse.github.io/blogs/cirralis).
 
-Prepared for Warren Woodhouse.
+Build guide for Planet Coaster: Console Edition and Planet Coaster 2: Console Edition
 
-**No mods. No DLC content.**
+**No mods and No DLC Content Packs**
 
-The coaster in your photo is **Zadra** at Energylandia in Poland: the huge red-track RMC hybrid with natural timber supports, a near-vertical first drop, a zero-G stall and two zero-G rolls.
+The coaster is **Zadra** and it’s at Energylandia in Poland: the huge red-track RMC hybrid with natural timber supports, a near-vertical first drop, a zero-G stall and two zero-G rolls.
 
 ---
 
