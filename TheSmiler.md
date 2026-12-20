@@ -4,8 +4,6 @@
 
 Prepared for Warren Woodhouse. No mods are required.
 
-> Important correction noted: this is **The Smiler**, as shown in your screenshots, not “The Screamer”.
-
 ---
 
 # 1. The real ride you are recreating
