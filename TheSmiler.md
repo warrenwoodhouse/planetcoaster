@@ -1,8 +1,8 @@
-# The Smiler — Complete Design Blueprints for PS5
+# The Smiler Blueprint Guide
 
-## Planet Coaster: Console Edition and Planet Coaster 2
+Guide by [Warren Woodhouse](https://warrenwoodhouse.github.io/) with support from [Cirrus](https://warrenwoodhouse.github.io/blogs/cirralis).
 
-Prepared for Warren Woodhouse. No mods are required.
+Build guide for Planet Coaster: Console Edition and Planet Coaster 2: Console Edition
 
 ---
 
